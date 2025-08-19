@@ -1,4 +1,4 @@
-#for Encode and Decode
+#for Encoding and Decoding 
 
 #process step : 1.plain text / 2. Key (Shift Number)
 
